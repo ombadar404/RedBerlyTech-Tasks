@@ -1,0 +1,5 @@
+com\campus\parking\ParkingApplication.class
+com\campus\parking\ParkingController.class
+com\campus\parking\ParkingSlots.class
+com\campus\parking\ZoneAvailability.class
+com\campus\parking\ParkingService.class
